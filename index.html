@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 20th Anniversary, Mamma & Baba</title>
+<meta name="description" content="A little celebration of twenty years of love, trust and togetherness.">
+<style>
+:root{--wine:#310812;--wine2:#570f23;--red:#791b35;--cream:#f8eee7;--gold:#d9b98c;--muted:#e8cfc5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#68182f 0%,#310812 46%,#16050b 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+main{width:min(900px,92%);margin:0 auto;padding:42px 0 60px}
+.frame{position:relative;border:1px solid rgba(217,185,140,.72);outline:1px solid rgba(217,185,140,.22);outline-offset:7px;padding:clamp(24px,6vw,64px);text-align:center;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(0,0,0,.12));box-shadow:0 25px 80px #09020780}
+.kicker{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
+h1{font-size:clamp(38px,8vw,76px);line-height:1.03;font-weight:400;margin:22px 0 15px;color:#fff5ee}
+h1 span{display:block;color:#e7c7b1;font-style:italic;font-size:.72em;margin-top:10px}
+.subtitle{letter-spacing:.18em;text-transform:uppercase;font:11px/2 Arial,sans-serif;color:var(--muted);margin:24px auto;max-width:550px}
+.ornament{color:var(--gold);font-size:26px;letter-spacing:12px;margin:22px 0}
+.rose{font-size:22px;color:#d6a6a5}
+button{border:1px solid var(--gold);background:linear-gradient(135deg,#7b1d39,#4b0c20);color:#fff4eb;padding:15px 28px;font:12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;margin-top:18px;transition:.25s}
+button:hover{background:#8b2946;transform:translateY(-2px)}
+#surprise{display:none;margin-top:42px;animation:fade .8s ease}
+#surprise.show{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.photo-note{max-width:540px;margin:24px auto;padding:30px 20px;border:1px dashed rgba(217,185,140,.55);color:#e8cfc5;background:#210711}
+.photo-note strong{display:block;color:var(--gold);font-size:19px;margin-bottom:10px}
+.message{max-width:650px;margin:30px auto 0;font-size:17px;line-height:1.9;color:#f5e4da}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:42px 0 0;text-align:center}
+.dua{padding:22px 18px;border:1px solid rgba(217,185,140,.35);background:#ffffff08;font-size:15px;line-height:1.7;color:#f4e1d7}
+.dua:before{content:"✦";display:block;color:var(--gold);margin-bottom:8px}
+footer{margin-top:45px;color:#d7b6a8;font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+@media(max-width:480px){main{padding:28px 0 42px}.frame{padding:28px 19px}.message{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<section class="frame">
+<div class="kicker">A celebration of love & togetherness</div>
+<div class="ornament">✦ ❧ ✦</div>
+<div class="rose">❧</div>
+<h1>Happy Anniversary <span>Mamma &amp; Baba</span></h1>
+<div class="subtitle">20 years of love, trust &amp; togetherness</div>
+<div class="ornament">— ✧ —</div>
+<p style="font-size:17px;line-height:1.8;color:#f0d9ce">Twenty beautiful years. A lifetime of memories.<br>And a bond worth celebrating, always.</p>
+<button id="openBtn" type="button">Open your surprise</button>
+
+<section id="surprise" aria-live="polite">
+<div class="ornament">❧ ✦ ❧</div>
+<div class="photo-note">
+<strong>A little memory, just for you</strong>
+To add your photograph, upload it to this GitHub repository as <b>mamma-baba.jpg</b>. Then it can be placed here in the surprise.
+</div>
+<p class="message">Twenty years of togetherness, countless memories, endless sacrifices and a beautiful journey filled with love, patience and understanding.<br><br>May the years ahead bring even more happiness, beautiful moments and unforgettable memories. May your home always remain filled with laughter, peace and the blessings of Allah.<br><br>You both are a beautiful blessing. May Allah keep your smiles shining and your bond everlasting.</p>
+<div class="duas">
+<div class="dua">May Allah bless you both with endless happiness and good health. Ameen.</div>
+<div class="dua">May Allah always keep your beautiful jori together.</div>
+<div class="dua">May Allah fill your lives with peace, love and barakah.</div>
+<div class="dua">May your bond grow stronger with every passing year.</div>
+<div class="dua">May Allah keep you together in this world and Jannah. Ameen.</div>
+</div>
+</section>
+<footer>With love · Your 20th anniversary</footer>
+</section>
+</main>
+<script>
+document.getElementById('openBtn').addEventListener('click',function(){
+  document.getElementById('surprise').classList.add('show');
+  this.textContent='Your surprise is open';
+  this.disabled=true;
+  document.getElementById('surprise').scrollIntoView({behavior:'smooth',block:'start'});
+});
+</script>
+</body>
+</html>
